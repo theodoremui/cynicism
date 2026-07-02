@@ -1,7 +1,7 @@
 [project]
-name = "diversity-ideas"
+name = "campus-cynics"
 version = "0.1.0"
-description = "Studying diversity of ideas across college campuses"
+description = "Studying spread of cynicism across college campuses"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
