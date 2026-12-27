@@ -1,5 +1,5 @@
 [project]
-name = "campus-cynics"
+name = "cynicism"
 version = "0.1.0"
 description = "Studying spread of cynicism across college campuses"
 readme = "README.md"

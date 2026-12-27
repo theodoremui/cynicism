@@ -556,7 +556,7 @@ wheels = [
 ]
 
 [[package]]
-name = "campus-cynics"
+name = "cynicism"
 version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
